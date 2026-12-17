@@ -13,7 +13,12 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const project = projects.find((item) => item.id === slug);
   if (!project) return {};
-  return { title: `${project.name} | Nello Aurelius`, description: project.description };
+  const title = `${project.name} | Nello Aurelius`;
+  return {
+    title,
+    description: project.description,
+    openGraph: { type: "article", siteName: "Portfolio Nello Aurelius", title, description: project.description, url: `/projects/${project.id}` },
+  };
 }
 
 export default async function ProjectPage({ params }) {

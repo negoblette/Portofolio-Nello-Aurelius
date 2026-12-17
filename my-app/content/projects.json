@@ -756,6 +756,10 @@
         {
           "label": "Live site",
           "href": "https://pelarikalcer.vercel.app/"
+        },
+        {
+          "label": "Source code",
+          "href": "https://github.com/negoblette/Pelari-Kalcer"
         }
       ],
       "image": {
@@ -878,6 +882,10 @@
         {
           "label": "Live site",
           "href": "https://extractor-cv-ats.vercel.app/"
+        },
+        {
+          "label": "Source code",
+          "href": "https://github.com/negoblette/CV-Extractor"
         }
       ],
       "image": {

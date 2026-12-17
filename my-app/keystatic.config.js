@@ -50,7 +50,7 @@ export default config({
           pathPrefix: "my-app",
         },
   ui: {
-    brand: { name: "Portofolio Nello Aurelius" },
+    brand: { name: "Portfolio Nello Aurelius" },
   },
   singletons: {
     profile: singleton({

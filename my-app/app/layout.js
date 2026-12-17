@@ -16,10 +16,14 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description = "Portfolio of Nello Aurelius, a Computer Science student at Binus University who builds web apps.";
+
 export const metadata = {
-  title: "Portofolio Nello Aurelius",
-  description:
-    "Portfolio of Nello Aurelius, a Computer Science student at Binus University who builds web apps.",
+  metadataBase: new URL("https://portfolio-nello-aurelius.vercel.app"),
+  title: "Portfolio Nello Aurelius",
+  description,
+  openGraph: { type: "website", siteName: "Portfolio Nello Aurelius", title: "Portfolio Nello Aurelius", description, url: "/" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }) {

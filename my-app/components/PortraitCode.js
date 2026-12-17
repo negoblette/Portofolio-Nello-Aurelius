@@ -190,6 +190,7 @@ export default function PortraitCode() {
     pointer.current = { x, y };
     stage.current.style.setProperty("--mx", `${x}px`);
     stage.current.style.setProperty("--my", `${y}px`);
+    stage.current.classList.toggle("tip-left", x > box.width - 190);
     stage.current.classList.add("is-lit");
   };
 
@@ -212,17 +213,11 @@ export default function PortraitCode() {
       >
         <Image className="portrait__photo" src={portrait.src} alt={portrait.alt} fill sizes="(max-width: 860px) 100vw, 40vw" />
         <canvas className="portrait__code" ref={canvas} aria-hidden="true" />
+        <span className="portrait__tip" aria-hidden="true">
+          <span className="portrait__tip-hover">{open ? "Click for the code" : "Click for the photo"}</span>
+          <span className="portrait__tip-touch">{open ? "Tap for the code" : "Tap for the photo"}</span>
+        </span>
       </button>
-      <p className="portrait__hint small soft">
-        {open ? (
-          "Click to turn it back into code."
-        ) : (
-          <>
-            <span className="portrait__hint-hover">Hover to decode. Click for the photo.</span>
-            <span className="portrait__hint-touch">Tap for the photo.</span>
-          </>
-        )}
-      </p>
     </div>
   );
 }

@@ -40,7 +40,7 @@ export default function SiteNav() {
     <header className="nav">
       <div className="wrap nav__bar">
         <div className="nav__left">
-          <Link className="nav__name" href="/">{profile.name}&apos;s Portofolio</Link>
+          <Link className="nav__name" href="/">{profile.name}&apos;s Portfolio</Link>
           <nav className="nav__links" aria-label="Main">
             {links.map((link) => (
               <Link key={link.id} href={`/#${link.id}`} aria-current={link.id === current ? "true" : undefined}>
