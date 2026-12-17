@@ -22,7 +22,7 @@ export const metadata = {
   metadataBase: new URL("https://portfolio-nello-aurelius.vercel.app"),
   title: "Portfolio Nello Aurelius",
   description,
-  openGraph: { type: "website", siteName: "Portfolio Nello Aurelius", title: "Portfolio Nello Aurelius", description, url: "/" },
+  openGraph: { type: "website", siteName: "Portfolio Nello Aurelius", title: "Portfolio Nello Aurelius", description },
   twitter: { card: "summary_large_image" },
 };
 
