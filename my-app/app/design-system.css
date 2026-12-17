@@ -275,7 +275,7 @@ code, pre { font-family: var(--font-mono); }
 .about__accent { color: var(--accent-text); }
 .term { min-width: 0; margin-top: 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); font-family: var(--font-mono); font-size: 0.875rem; line-height: 1.55; overflow: hidden; }
 .term__bar { display: flex; justify-content: space-between; gap: 16px; padding: 10px 16px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.75rem; }
-.term__log { display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; height: clamp(172px, 25vh, 200px); overflow: hidden; padding: 12px 16px 0; }
+.term__log { display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; height: clamp(184px, 25vh, 200px); overflow: hidden; padding: 12px 16px 0; }
 .term__entry { flex: none; animation: arrive .25s ease both; }
 .term__output { color: var(--muted); overflow-wrap: anywhere; }
 .term__list { line-height: 1.4; }

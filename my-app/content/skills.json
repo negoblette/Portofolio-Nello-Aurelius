@@ -1,17 +1,18 @@
 {
   "soft": [
+    "Project management",
     "Teamwork",
-    "Clear communication",
+    "Communication",
     "Negotiation",
-    "Open mind",
-    "Critical thinking"
+    "Critical thinking",
+    "Open mind"
   ],
   "hard": [
     {
       "label": "Language",
       "items": [
-        "JavaScript",
         "TypeScript",
+        "JavaScript",
         "Python",
         "PHP",
         "C"
@@ -28,7 +29,9 @@
     {
       "label": "Backend",
       "items": [
+        "Node.js",
         "FastAPI",
+        "Celery",
         "Flask"
       ]
     },
@@ -36,30 +39,39 @@
       "label": "Database",
       "items": [
         "PostgreSQL",
-        "MySQL",
         "Prisma",
+        "MySQL",
         "Supabase"
       ]
     },
     {
       "label": "DevOps",
       "items": [
-        "Docker"
+        "Docker",
+        "Nginx",
+        "Git"
       ]
     },
     {
       "label": "AI",
       "items": [
-        "TensorFlow",
-        "n8n"
+        "n8n",
+        "AI APIs",
+        "TensorFlow"
       ]
     },
     {
-      "label": "Others",
+      "label": "Tools",
       "items": [
-        "Video editing",
-        "Content captioning",
-        "Data entry"
+        "Figma",
+        "Excel"
+      ]
+    },
+    {
+      "label": "Spoken",
+      "items": [
+        "English",
+        "Indonesian"
       ]
     }
   ]
